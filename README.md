@@ -1,6 +1,6 @@
 # bubble_tower_3d
 
-A new Flutter project.
+[![Build Flutter APK and Publish Release](https://github.com/amalkochuparambilp/flutter-web-game/actions/workflows/release-apk.yml/badge.svg)](https://github.com/amalkochuparambilp/flutter-web-game/actions/workflows/release-apk.yml)
 
 ## Getting Started
 
